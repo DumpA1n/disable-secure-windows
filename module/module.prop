@@ -3,4 +3,4 @@ name=Disable Secure Windows
 version=1.0.0
 versionCode=1
 author=DumpA1n
-description=Enables WindowManagerService.mDisableSecureWindows after boot via temporary resetprop without modifying services.jar or leaving mounts.
+description=Disable FLAG_SECURE screenshot & screen-record block without mounts.
